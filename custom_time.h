@@ -7,12 +7,9 @@
  * below is included in the resulting source code, for example:
  * "Portions Copyright (C) Steve Rabin, 2000"
  */
-#ifndef _CUSTOM_TIME_H
-#define _CUSTOM_TIME_H
+#pragma once
 
 void InitTime( void );
 void MarkTimeThisTick( void );
 float GetElapsedTime( void );
 float GetExactTime( void );
-
-#endif

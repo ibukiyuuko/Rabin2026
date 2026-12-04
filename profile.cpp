@@ -13,29 +13,28 @@
 #include <cstdio> 
 #include <cstring> 
 
-struct ProfileSample { //TODO: default initialize
-    bool valid; //TODO: dont need valid                   // Whether this data is valid
-    unsigned int instances; // # of times ProfileBegin called
-    int openCount;              // # of times ProfileBegin w/o ProfileEnd
-    std::string szName; //TODO: change it to string, change name              // Name of sample
-    float startTime;               // The current open profile start time
-    float accumulator;             // All samples this frame added together
-    float fChildrenSampleTime; //TODO: rename      // Time taken by all children
-    unsigned int parentsNum;       // Number of profile parents
-} ;
-
+struct ProfileSample { 
+    unsigned int instances = 1; // # of times ProfileBegin called
+    int openCount = 1;              // # of times ProfileBegin w/o ProfileEnd
+    std::string name;              // Name of sample
+    float startTime = 0.0f;               // The current open profile start time
+    float accumulator = 0.0f;             // All samples this frame added together
+    float childrenSampleTime = 0.0f;       // Time taken by all children
+    unsigned int parentsNum = 0;       // Number of profile parents
+};
+struct TimePercent {
+    float ave = 0.0;       // Average time per frame (percentage)
+    float min = 0.0;       // Minimum time per frame (percentage)
+    float max = 0.0;       // Maximum time per frame (percentage)
+};
 struct ProfileSampleHistory {
-    bool valid; //TODO: dont need valid     // Whether the data is valid
-    std::string szName; // Name of the sample
-    float ave;       // Average time per frame (percentage)
-    float min;       // Minimum time per frame (percentage)
-    float max;       // Maximum time per frame (percentage)
-} ;
+    std::string name = ""; // Name of the sample
+    TimePercent time;
+};
 
-#define NUM_PROFILE_SAMPLES 50
 std::vector<ProfileSample> samples;
 std::vector<ProfileSampleHistory> history;
-float g_startProfile = 0.0f; //TODO: is it a global variable?
+float g_startProfile = 0.0f; 
 float g_endProfile = 0.0f;
 
 void Init(void){
@@ -44,7 +43,7 @@ void Init(void){
 
 void ProfileBegin(const std::string& name){
     for (auto& sample : samples) {
-        if (sample.szName == name) {
+        if (sample.name == name) {
             sample.openCount++;
             sample.instances++;
             sample.startTime = GetExactTime();
@@ -55,16 +54,16 @@ void ProfileBegin(const std::string& name){
     samples.push_back(ProfileSample{ //TODO: constructor
         .instances = 1,
         .openCount = 1,
-        .szName = name,
+        .name = name,
         .startTime = GetExactTime(),
         .accumulator = 0.0f,
-        .fChildrenSampleTime = 0.0f
+        .childrenSampleTime = 0.0f
         });
 }
 
-void ProfileEnd(const std::string& name){ //TODO: check if it's correct
+void ProfileEnd(const std::string& name){
     auto result = std::ranges::find_if(samples, [&name](const ProfileSample& sample) {
-        return sample.szName == name;
+        return sample.name == name;
         });
     if (result == samples.end()) return;
     result->openCount--;
@@ -79,12 +78,69 @@ void ProfileEnd(const std::string& name){ //TODO: check if it's correct
         return a.startTime < b.startTime;
         });
     if (maxParentTime != parent.end()) {
-        maxParentTime->fChildrenSampleTime += dif;
+        maxParentTime->childrenSampleTime += dif;
     }
     result->accumulator += dif;
 }
 
-void DrawOutput(void){
+void StoreInHistory(const std::string&  name, float percent){
+    float oldRatio;
+    float newRatio = 0.8f * GetElapsedTime();
+    if(newRatio > 1.0f){
+        newRatio = 1.0f;
+    }
+    oldRatio = 1.0f - newRatio;
+
+    //check if it's already exist
+    auto result = std::ranges::find_if(history, [&name] (const ProfileSampleHistory& history) { //TODO: make "find the same name in Profile" a function
+        return history.name == name;
+        });
+    if (result != history.end()) {
+        result->time.ave = (result->time.ave * oldRatio) + (percent * newRatio);
+        if (percent < result->time.min) {
+            result->time.min = percent;
+        }
+        else {
+            result->time.min = (result->time.min * oldRatio) + (percent * newRatio);
+        }
+
+        if (result->time.min < 0.0f) {
+            result->time.min = 0.0f;
+        }
+
+        if (percent > result->time.max) {
+            result->time.max = percent;
+        }
+        else {
+            result->time.max =
+                (result->time.max * oldRatio) + (percent * newRatio);
+        }
+    }
+    else {
+        history.push_back(ProfileSampleHistory{ //TODO: constructor
+        .name = name,
+        .time = {
+            .ave = percent,
+            .min = percent,
+            .max = percent
+            }
+            });
+    }
+}
+
+void GetFromHistory(const std::string& name, TimePercent& time){ 
+    if (history.empty()) return;
+    auto result = std::ranges::find_if(history, [&name](const ProfileSampleHistory& his) {
+        return his.name == name;
+        });
+    if (result != history.end()) {
+        result->time = time;
+        return;
+    }
+    time = { 0.0f, 0.0f, 0.0f };
+}
+
+void DrawOutput(void) {
     if (samples.empty()) return;
 
     g_endProfile = GetExactTime();
@@ -98,78 +154,18 @@ void DrawOutput(void){
         else if (sample.openCount > 0) {
             assert(!"ProfileBegin() called without a ProfileEnd()");
         }
-        auto sampleTime = sample.accumulator - sample.fChildrenSampleTime;
+        auto sampleTime = sample.accumulator - sample.childrenSampleTime;
         auto percentTime = (sampleTime / (g_endProfile - g_startProfile)) * 100.0f;
-        auto aveTime = percentTime;
-        auto minTime = percentTime;
-        auto maxTime = percentTime;
-        StoreInHistory(sample.szName, percentTime);
-        GetFromHistory(sample.szName, &aveTime, &minTime, &maxTime);
-        
-        auto indentedName = sample.szName;
-        //for (auto indent = 0; indent < samples[i].parentsNum; indent++) {
-        //    
-        //}
-        std::println("{:5.1f} : {:5.1f} : {:5.1f} : {:3} :   {}", aveTime, minTime, maxTime, sample.instances, indentedName);
+        TimePercent percent = { percentTime ,percentTime ,percentTime };
+        StoreInHistory(sample.name, percentTime);
+        GetFromHistory(sample.name, percent);
+
+        auto indentedName = sample.name;
+        std::println("{:5.1f} : {:5.1f} : {:5.1f} : {:3} :   {}", percent.ave, percent.max, percent.min, sample.instances, indentedName);
     }
     std::println("");
     { // Reset samples for next frame
+        samples.clear();
         g_startProfile = GetExactTime();
     }
-}
-
-void StoreInHistory(const std::string&  name, float percent){
-    unsigned int i = 0;
-    float oldRatio;
-    float newRatio = 0.8f * GetElapsedTime();
-    if(newRatio > 1.0f){
-        newRatio = 1.0f;
-    }
-    oldRatio = 1.0f - newRatio;
-
-    //check if it's already exist
-    auto result = std::ranges::find_if(history, [&name] (const ProfileSampleHistory& history) { //TODO: make "find the same name in Profile" a function
-        return history.szName == name;
-        });
-    if (result != history.end()) {
-        result->ave = (result->ave * oldRatio) + (percent * newRatio);
-        if (percent < result->min) {
-            result->min = percent;
-        }
-        else {
-            result->min = (result->min * oldRatio) + (percent * newRatio);
-        }
-        if (result->min < 0.0f) {
-            result->min = 0.0f;
-        }
-
-        if (percent > result->max) {
-            result->max = percent;
-        }
-        else {
-            result->max =
-                (result->max * oldRatio) + (percent * newRatio);
-        }
-    }
-    else {
-        history.push_back(ProfileSampleHistory{ //TODO: constructor
-        .szName = name,
-        .ave = percent,
-        .min = percent,
-        .max = percent
-            });
-    }
-}
-
-void GetFromHistory(const std::string& name, float* ave, float* min, float* max){ //TODO: check the pointer
-    if (history.empty()) return;
-    auto result = std::ranges::find_if(history, [&name](const ProfileSampleHistory& his) {
-        return his.szName == name;
-        });
-    if (result != history.end()) {
-        result->ave = *ave;
-        result->min = *min;
-        result->max = *max;
-    }
-    *ave = *min = *max = 0.0f; //TODO: declare one value in a row
 }
