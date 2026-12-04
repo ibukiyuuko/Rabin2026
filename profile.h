@@ -10,13 +10,14 @@
 
 #ifndef _PROFILE_H //TODO: 
 #define _PROFILE_H
+#include <string>
 
 void Init(void); //TODO: naming, dont need to have profile everywhere
-void ProfileBegin(const char* name); //TODO: dont use raw pointer for output, string_view
-void ProfileEnd(const char* name);
-void DumpOutputToBuffer(void);
-void StoreInHistory(const char* name, float percent);
-void GetFromHistory(const char* name, float* ave, float* min, float* max);
-void Draw(void); //TODO: set the function private, move to cpp file
+void ProfileBegin(const std::string& name); //TODO: dont use raw pointer for output, string_view
+void ProfileEnd(const std::string& name);
+void DrawOutput(void);
+void StoreInHistory(const std::string& name, float percent);
+void GetFromHistory(const std::string& name, float* ave, float* min, float* max);
+//void Draw(void); //TODO: set the function private, move to cpp file
 
 #endif

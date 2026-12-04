@@ -11,12 +11,12 @@ void update(){ std::this_thread::sleep_for(200ms); }
 void render(){
     std::this_thread::sleep_for(400ms);
 
-}
+} //TODO: new file
 
 int main(){
     bool exitGame = false;
     InitTime();
-    ProfileInit();
+    Init();
     while(!exitGame){
         ProfileBegin("Main Game Loop");
         input();
@@ -26,8 +26,8 @@ int main(){
         ProfileEnd("Graphics");
         ProfileEnd("Main Game Loop");
 
-        ProfileDumpOutputToBuffer(); // stop the clock and calculate all timings
-        ProfileDraw(); // present all measurements for this frame
+        DrawOutput(); // stop the clock and calculate all timings
+        //Draw(); // present all measurements for this frame
     }
     return 0;
 }

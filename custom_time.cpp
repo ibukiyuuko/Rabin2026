@@ -57,9 +57,9 @@ void MarkTimeThisTick(void) {
 
 float GetElapsedTime(void) { return (g_TimeLastTick); }
 
-float GetExactTime(void) {
+float GetExactTime(void) noexcept { //TODO: steady_clock
 #ifdef _WIN32
-  return (((float)timeGetTime()) / 1000.0f);
+  return (((float)timeGetTime()) / 1000.0f); //TODO: static_cast
 #else
   struct timeb tp;
 
