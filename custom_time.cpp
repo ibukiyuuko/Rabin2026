@@ -7,65 +7,30 @@
  * below is included in the resulting source code, for example:
  * "Portions Copyright (C) Steve Rabin, 2000"
  */
-#define _CRT_SECURE_NO_WARNINGS
-#ifdef _WIN32
-#include <time.h>
-#include <windows.h>
-#else
-#include <stdio.h>
-#include <sys/timeb.h>
-#endif
+#include<chrono>
 
-#ifdef _WIN32
-float g_StartTime = -1.0f;
-#else
-struct timeb g_StartTimeb;
-#endif
-float g_CurrentTime = -1.0f;
-float g_TimeLastTick = -1.0f;
+auto globalStartTime = std::chrono::steady_clock::now();
+float currentTime = -1.0f;
+float timeLastTick = -1.0f;
 
-void InitTime(void) {
-#ifdef _WIN32
-  g_StartTime = ((float)timeGetTime()) / 1000.0f;
-#else
-  ftime(&g_StartTimeb);
-#endif
-  g_CurrentTime = 0.0f;
-  g_TimeLastTick = 0.001f;
+void InitTime() noexcept {
+    globalStartTime = std::chrono::steady_clock::now();
+    currentTime = -1.0f;
+    timeLastTick = -1.0f;
 }
 
-void MarkTimeThisTick(void) {
-#ifdef _WIN32
-  float newTime = (((float)timeGetTime()) / 1000.0f) - g_StartTime;
-#else
-  struct timeb tp;
+float GetElapsedTime() noexcept { return (timeLastTick); }
 
-  ftime(&tp);
-
-  float newTime = tp.time - g_StartTimeb.time + (tp.millitm / 1000.0) -
-                  (g_StartTimeb.millitm / 1000.0);
-
-#endif
-
-  g_TimeLastTick = newTime - g_CurrentTime;
-  g_CurrentTime = newTime;
-
-  if (g_TimeLastTick <= 0.0f) {
-    g_TimeLastTick = 0.001f;
-  }
+float GetExactTime() noexcept { 
+    const std::chrono::duration<float> result = std::chrono::steady_clock::now() - globalStartTime;
+    return result.count();
 }
 
-float GetElapsedTime(void) { return (g_TimeLastTick); }
-
-float GetExactTime(void) noexcept { //TODO: steady_clock
-#ifdef _WIN32
-  return (((float)timeGetTime()) / 1000.0f); //TODO: static_cast
-#else
-  struct timeb tp;
-
-  ftime(&tp);
-
-  return tp.time - g_StartTimeb.time + (tp.millitm / 1000.0) -
-         (g_StartTimeb.millitm / 1000.0);
-#endif
+void MarkTimeThisTick() noexcept {
+    const auto newTime = GetExactTime();
+    timeLastTick = newTime - currentTime;
+    currentTime = newTime;
+    if (timeLastTick <= 0.0f) {
+        timeLastTick = 0.001f;
+    }
 }

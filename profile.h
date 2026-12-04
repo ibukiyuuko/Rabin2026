@@ -11,7 +11,7 @@
 #pragma once
 #include <string>
 
-void Init(void);
+void Init();
 void ProfileBegin(const std::string& name);
 void ProfileEnd(const std::string& name);
-void DrawOutput(void);
+void DrawOutput();

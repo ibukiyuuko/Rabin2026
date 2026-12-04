@@ -9,7 +9,6 @@
  */
 #pragma once
 
-void InitTime( void );
-void MarkTimeThisTick( void );
-float GetElapsedTime( void );
-float GetExactTime( void );
+void InitTime();
+float GetElapsedTime();
+float GetExactTime();

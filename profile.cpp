@@ -1,5 +1,3 @@
-#define _CRT_SECURE_NO_WARNINGS //TODO: let compiler change the c style to c++ (?) delete it after refactoring
-
 #include "profile.h"
 #include "custom_time.h"
 #include <iostream>
@@ -31,10 +29,10 @@ struct ProfileSampleHistory {
 
 std::vector<ProfileSample> samples;
 std::vector<ProfileSampleHistory> history;
-float g_startProfile = 0.0f; 
-float g_endProfile = 0.0f;
+static float g_startProfile = 0.0f; 
+static float g_endProfile = 0.0f;
 
-void Init(void){
+void Init(){
     g_startProfile = GetExactTime();
 }
 
@@ -94,7 +92,7 @@ void StoreInHistory(const std::string&  name, float percent){
         return his.name == name;
         });
     if (result != history.end()) {
-        result->time.ave = (result->time.ave * oldRatio) + (percent * newRatio);
+        result->time.ave = (result->time.ave * oldRatio) + (percent * newRatio); //TODO: check if there's anything that can be improved
         if (percent < result->time.min) {
             result->time.min = percent;
         }
@@ -138,7 +136,7 @@ void GetFromHistory(const std::string& name, TimePercent& time){
     time = { 0.0f, 0.0f, 0.0f };
 }
 
-void DrawOutput(void) {
+void DrawOutput() {
     if (samples.empty()) return;
 
     g_endProfile = GetExactTime();

@@ -27,7 +27,6 @@ int main(){
         ProfileEnd("Main Game Loop");
 
         DrawOutput(); // stop the clock and calculate all timings
-        //Draw(); // present all measurements for this frame
     }
     return 0;
 }
