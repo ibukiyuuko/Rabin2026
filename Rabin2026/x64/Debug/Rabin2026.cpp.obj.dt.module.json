@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Rabin2026\\x64\\Debug\\Rabin2026.obj",
+            "outputs": [
+                "Rabin2026\\x64\\Debug\\Rabin2026.cpp.obj.dt.module.json",
+                "Rabin2026\\x64\\Debug\\Rabin2026.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

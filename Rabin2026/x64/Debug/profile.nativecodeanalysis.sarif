@@ -1,0 +1,5259 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 39,
+                  "startColumn": 9,
+                  "endLine": 39,
+                  "endColumn": 20
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileInit",
+                  "decoratedName": "?ProfileInit@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 40,
+                  "startColumn": 9,
+                  "endLine": 40,
+                  "endColumn": 20
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileInit",
+                  "decoratedName": "?ProfileInit@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 39,
+                  "startColumn": 9,
+                  "endLine": 39,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileInit",
+                  "decoratedName": "?ProfileInit@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 40,
+                  "startColumn": 9,
+                  "endLine": 40,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileInit",
+                  "decoratedName": "?ProfileInit@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 48,
+                  "startColumn": 38,
+                  "endLine": 48,
+                  "endColumn": 49
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 49,
+                  "startColumn": 19,
+                  "endLine": 49,
+                  "endColumn": 30
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 51,
+                  "startColumn": 13,
+                  "endLine": 51,
+                  "endColumn": 24
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 52,
+                  "startColumn": 13,
+                  "endLine": 52,
+                  "endColumn": 24
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 53,
+                  "startColumn": 13,
+                  "endLine": 53,
+                  "endColumn": 24
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 54,
+                  "startColumn": 13
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 65,
+                  "startColumn": 12,
+                  "endLine": 65,
+                  "endColumn": 23
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 66,
+                  "startColumn": 5,
+                  "endLine": 66,
+                  "endColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 67,
+                  "startColumn": 5,
+                  "endLine": 67,
+                  "endColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 68,
+                  "startColumn": 5,
+                  "endLine": 68,
+                  "endColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 69,
+                  "startColumn": 5,
+                  "endLine": 69,
+                  "endColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 70,
+                  "startColumn": 5,
+                  "endLine": 70,
+                  "endColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 71,
+                  "startColumn": 5,
+                  "endLine": 71,
+                  "endColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 48,
+                  "startColumn": 38,
+                  "endLine": 48,
+                  "endColumn": 61
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 49,
+                  "startColumn": 12,
+                  "endLine": 49,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 49,
+                  "startColumn": 12,
+                  "endLine": 49,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 51,
+                  "startColumn": 13,
+                  "endLine": 51,
+                  "endColumn": 39
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 52,
+                  "startColumn": 13,
+                  "endLine": 52,
+                  "endColumn": 43
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 53,
+                  "startColumn": 13,
+                  "endLine": 53,
+                  "endColumn": 51
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 54,
+                  "startColumn": 13
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 65,
+                  "startColumn": 5,
+                  "endLine": 65,
+                  "endColumn": 33
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 65,
+                  "startColumn": 5,
+                  "endLine": 65,
+                  "endColumn": 33
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 66,
+                  "startColumn": 5,
+                  "endLine": 66,
+                  "endColumn": 27
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 67,
+                  "startColumn": 5,
+                  "endLine": 67,
+                  "endColumn": 34
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 68,
+                  "startColumn": 5,
+                  "endLine": 68,
+                  "endColumn": 38
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 69,
+                  "startColumn": 5,
+                  "endLine": 69,
+                  "endColumn": 33
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 70,
+                  "startColumn": 5,
+                  "endLine": 70,
+                  "endColumn": 43
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 71,
+                  "startColumn": 5,
+                  "endLine": 71,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileBegin",
+                  "decoratedName": "?ProfileBegin@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 77,
+                  "startColumn": 38,
+                  "endLine": 77,
+                  "endColumn": 49
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 78,
+                  "startColumn": 19,
+                  "endLine": 78,
+                  "endColumn": 30
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 82,
+                  "startColumn": 13,
+                  "endLine": 82,
+                  "endColumn": 24
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 85,
+                  "startColumn": 19,
+                  "endLine": 85,
+                  "endColumn": 34
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 86,
+                  "startColumn": 20,
+                  "endLine": 86,
+                  "endColumn": 35
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 92,
+                  "startColumn": 25,
+                  "endLine": 92,
+                  "endColumn": 41
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 91,
+                  "startColumn": 31,
+                  "endLine": 91,
+                  "endColumn": 46
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 101,
+                  "startColumn": 13,
+                  "endLine": 101,
+                  "endColumn": 24
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 104,
+                  "startColumn": 17,
+                  "endLine": 104,
+                  "endColumn": 33
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 105,
+                  "startColumn": 32,
+                  "endLine": 105,
+                  "endColumn": 43
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 109,
+                  "startColumn": 13,
+                  "endLine": 109,
+                  "endColumn": 24
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 109,
+                  "startColumn": 53,
+                  "endLine": 109,
+                  "endColumn": 64
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26496",
+          "message": {
+            "text": "The variable 'fEndTime' does not change after construction, mark it as const (con.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 81,
+                  "startColumn": 19,
+                  "endLine": 81,
+                  "endColumn": 42
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 77,
+                  "startColumn": 38,
+                  "endLine": 77,
+                  "endColumn": 61
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 78,
+                  "startColumn": 12,
+                  "endLine": 78,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 78,
+                  "startColumn": 12,
+                  "endLine": 78,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 82,
+                  "startColumn": 13,
+                  "endLine": 82,
+                  "endColumn": 39
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 85,
+                  "startColumn": 19,
+                  "endLine": 85,
+                  "endColumn": 46
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 86,
+                  "startColumn": 51
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 91,
+                  "startColumn": 59
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 91,
+                  "startColumn": 59
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 101,
+                  "startColumn": 13,
+                  "endLine": 101,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 104,
+                  "startColumn": 55
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 104,
+                  "startColumn": 55
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 109,
+                  "startColumn": 13,
+                  "endLine": 109,
+                  "endColumn": 65
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 109,
+                  "startColumn": 13,
+                  "endLine": 109,
+                  "endColumn": 65
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileEnd",
+                  "decoratedName": "?ProfileEnd@@YAXPEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 125,
+                  "startColumn": 38,
+                  "endLine": 125,
+                  "endColumn": 49
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 131,
+                  "startColumn": 12,
+                  "endLine": 131,
+                  "endColumn": 23
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 133,
+                  "startColumn": 19,
+                  "endLine": 133,
+                  "endColumn": 30
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 137,
+                  "startColumn": 22,
+                  "endLine": 137,
+                  "endColumn": 33
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 137,
+                  "startColumn": 50,
+                  "endLine": 137,
+                  "endColumn": 61
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 143,
+                  "startColumn": 31,
+                  "endLine": 143,
+                  "endColumn": 42
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 144,
+                  "startColumn": 31,
+                  "endLine": 144,
+                  "endColumn": 42
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 150,
+                  "startColumn": 29,
+                  "endLine": 150,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 152,
+                  "startColumn": 30,
+                  "endLine": 152,
+                  "endColumn": 41
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 153,
+                  "startColumn": 34,
+                  "endLine": 153,
+                  "endColumn": 45
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 167,
+                  "startColumn": 13,
+                  "endLine": 167,
+                  "endColumn": 24
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 125,
+                  "startColumn": 38,
+                  "endLine": 125,
+                  "endColumn": 61
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 131,
+                  "startColumn": 12,
+                  "endLine": 131,
+                  "endColumn": 41
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 133,
+                  "startColumn": 19,
+                  "endLine": 133,
+                  "endColumn": 48
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 137,
+                  "startColumn": 9,
+                  "endLine": 137,
+                  "endColumn": 62
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 137,
+                  "startColumn": 9,
+                  "endLine": 137,
+                  "endColumn": 62
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 143,
+                  "startColumn": 9,
+                  "endLine": 143,
+                  "endColumn": 52
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 143,
+                  "startColumn": 9,
+                  "endLine": 143,
+                  "endColumn": 52
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 144,
+                  "startColumn": 9,
+                  "endLine": 144,
+                  "endColumn": 73
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 144,
+                  "startColumn": 9,
+                  "endLine": 144,
+                  "endColumn": 73
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'ave': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 147,
+                  "startColumn": 9,
+                  "endLine": 147,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'min': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 148,
+                  "startColumn": 9,
+                  "endLine": 148,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'max': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 149,
+                  "startColumn": 9,
+                  "endLine": 149,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'num': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 150,
+                  "startColumn": 9,
+                  "endLine": 150,
+                  "endColumn": 41
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 150,
+                  "startColumn": 9,
+                  "endLine": 150,
+                  "endColumn": 41
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'indentedName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 152,
+                  "startColumn": 9,
+                  "endLine": 152,
+                  "endColumn": 42
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 152,
+                  "startColumn": 9,
+                  "endLine": 152,
+                  "endColumn": 42
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 152,
+                  "startColumn": 9,
+                  "endLine": 152,
+                  "endColumn": 42
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 153,
+                  "startColumn": 25,
+                  "endLine": 153,
+                  "endColumn": 46
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'name': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 154,
+                  "startColumn": 13,
+                  "endLine": 154,
+                  "endColumn": 36
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'indentedName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 154,
+                  "startColumn": 13,
+                  "endLine": 154,
+                  "endColumn": 36
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'indentedName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 155,
+                  "startColumn": 13,
+                  "endLine": 155,
+                  "endColumn": 34
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'name': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 155,
+                  "startColumn": 13,
+                  "endLine": 155,
+                  "endColumn": 34
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'line': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 158,
+                  "startColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'ave': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 158,
+                  "startColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'min': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 158,
+                  "startColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'max': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 158,
+                  "startColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'num': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 158,
+                  "startColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'indentedName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 158,
+                  "startColumn": 16
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'line': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 160,
+                  "startColumn": 9,
+                  "endLine": 160,
+                  "endColumn": 24
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 167,
+                  "startColumn": 13,
+                  "endLine": 167,
+                  "endColumn": 35
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'ave' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 129,
+                  "startColumn": 14
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "ave"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'indentedName' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 128,
+                  "startColumn": 36
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "indentedName"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'minTime' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 127,
+                  "startColumn": 49
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "minTime"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'line' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 128,
+                  "startColumn": 14
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "line"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'maxTime' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 127,
+                  "startColumn": 58
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "maxTime"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'max' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 129,
+                  "startColumn": 32
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "max"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'aveTime' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 127,
+                  "startColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "aveTime"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'num' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 129,
+                  "startColumn": 41
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "num"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'name' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 128,
+                  "startColumn": 25
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "name"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'min' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 129,
+                  "startColumn": 23
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "min"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'percentTime' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 127,
+                  "startColumn": 27
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "percentTime"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'sampleTime' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 127,
+                  "startColumn": 15
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "sampleTime"
+          }
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 181,
+                  "startColumn": 38,
+                  "endLine": 181,
+                  "endColumn": 49
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 182,
+                  "startColumn": 19,
+                  "endLine": 182,
+                  "endColumn": 30
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 183,
+                  "startColumn": 13,
+                  "endLine": 183,
+                  "endColumn": 24
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 183,
+                  "startColumn": 34,
+                  "endLine": 183,
+                  "endColumn": 45
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 184,
+                  "startColumn": 26,
+                  "endLine": 184,
+                  "endColumn": 37
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 185,
+                  "startColumn": 17,
+                  "endLine": 185,
+                  "endColumn": 28
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 187,
+                  "startColumn": 17,
+                  "endLine": 187,
+                  "endColumn": 28
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 188,
+                  "startColumn": 22,
+                  "endLine": 188,
+                  "endColumn": 33
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 191,
+                  "startColumn": 16,
+                  "endLine": 191,
+                  "endColumn": 27
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 192,
+                  "startColumn": 17,
+                  "endLine": 192,
+                  "endColumn": 28
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 195,
+                  "startColumn": 26,
+                  "endLine": 195,
+                  "endColumn": 37
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 196,
+                  "startColumn": 17,
+                  "endLine": 196,
+                  "endColumn": 28
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 198,
+                  "startColumn": 17,
+                  "endLine": 198,
+                  "endColumn": 28
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 199,
+                  "startColumn": 22,
+                  "endLine": 199,
+                  "endColumn": 33
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 207,
+                  "startColumn": 16,
+                  "endLine": 207,
+                  "endColumn": 27
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 208,
+                  "startColumn": 9,
+                  "endLine": 208,
+                  "endColumn": 20
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 209,
+                  "startColumn": 9,
+                  "endLine": 209,
+                  "endColumn": 20
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 209,
+                  "startColumn": 29,
+                  "endLine": 209,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 209,
+                  "startColumn": 49,
+                  "endLine": 209,
+                  "endColumn": 60
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 181,
+                  "startColumn": 38,
+                  "endLine": 181,
+                  "endColumn": 61
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 182,
+                  "startColumn": 12,
+                  "endLine": 182,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression '(g_history[i]).szName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 182,
+                  "startColumn": 12,
+                  "endLine": 182,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 183,
+                  "startColumn": 13,
+                  "endLine": 183,
+                  "endColumn": 77
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 183,
+                  "startColumn": 13,
+                  "endLine": 183,
+                  "endColumn": 77
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 184,
+                  "startColumn": 16,
+                  "endLine": 184,
+                  "endColumn": 38
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 185,
+                  "startColumn": 17,
+                  "endLine": 185,
+                  "endColumn": 37
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 187,
+                  "startColumn": 35
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 187,
+                  "startColumn": 35
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 191,
+                  "startColumn": 16,
+                  "endLine": 191,
+                  "endColumn": 36
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 192,
+                  "startColumn": 17,
+                  "endLine": 192,
+                  "endColumn": 37
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 195,
+                  "startColumn": 16,
+                  "endLine": 195,
+                  "endColumn": 38
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 196,
+                  "startColumn": 17,
+                  "endLine": 196,
+                  "endColumn": 37
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 198,
+                  "startColumn": 35
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 198,
+                  "startColumn": 35
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 207,
+                  "startColumn": 9,
+                  "endLine": 207,
+                  "endColumn": 37
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression '(g_history[i]).szName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 207,
+                  "startColumn": 9,
+                  "endLine": 207,
+                  "endColumn": 37
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 208,
+                  "startColumn": 9,
+                  "endLine": 208,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 209,
+                  "startColumn": 9,
+                  "endLine": 209,
+                  "endColumn": 69
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 209,
+                  "startColumn": 9,
+                  "endLine": 209,
+                  "endColumn": 69
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 209,
+                  "startColumn": 9,
+                  "endLine": 209,
+                  "endColumn": 69
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'oldRatio' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 174,
+                  "startColumn": 11
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "oldRatio"
+          }
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 217,
+                  "startColumn": 38,
+                  "endLine": 217,
+                  "endColumn": 49
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 218,
+                  "startColumn": 19,
+                  "endLine": 218,
+                  "endColumn": 30
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 219,
+                  "startColumn": 20,
+                  "endLine": 219,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 220,
+                  "startColumn": 20,
+                  "endLine": 220,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 221,
+                  "startColumn": 20,
+                  "endLine": 221,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26440",
+          "message": {
+            "text": "Function 'GetProfileFromHistory' can be declared 'noexcept' (f.6)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 214,
+                  "startColumn": 6
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26429",
+          "message": {
+            "text": "Symbol 'ave' is never tested for nullness, it can be marked as not_null (f.23)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 214,
+                  "startColumn": 6
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26429",
+          "message": {
+            "text": "Symbol 'min' is never tested for nullness, it can be marked as not_null (f.23)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 214,
+                  "startColumn": 6
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26429",
+          "message": {
+            "text": "Symbol 'max' is never tested for nullness, it can be marked as not_null (f.23)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 214,
+                  "startColumn": 6
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 217,
+                  "startColumn": 38,
+                  "endLine": 217,
+                  "endColumn": 61
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 218,
+                  "startColumn": 12,
+                  "endLine": 218,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression '(g_history[i]).szName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 218,
+                  "startColumn": 12,
+                  "endLine": 218,
+                  "endColumn": 40
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 219,
+                  "startColumn": 14,
+                  "endLine": 219,
+                  "endColumn": 32
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 220,
+                  "startColumn": 14,
+                  "endLine": 220,
+                  "endColumn": 32
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 221,
+                  "startColumn": 14,
+                  "endLine": 221,
+                  "endColumn": 32
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.52.37029.0",
+          "informationUri": "https://aka.ms/cpp/ca",
+          "rules": [
+            {
+              "id": "C26429",
+              "name": "Use gsl::not_null",
+              "shortDescription": {
+                "text": "Symbol is never tested for nullness, it can be marked as gsl::not_null (f.23)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26429"
+            },
+            {
+              "id": "C26440",
+              "name": "Declare noexcept",
+              "shortDescription": {
+                "text": "Function can be declared 'noexcept' (f.6)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26440"
+            },
+            {
+              "id": "C26446",
+              "name": "Use gsl::at",
+              "shortDescription": {
+                "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26446"
+            },
+            {
+              "id": "C26482",
+              "name": "No dynamic array indexing",
+              "shortDescription": {
+                "text": "Only index into arrays using constant expressions (bounds.2)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26482"
+            },
+            {
+              "id": "C26485",
+              "name": "No array to pointer decay",
+              "shortDescription": {
+                "text": "No array to pointer decay (bounds.3)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26485"
+            },
+            {
+              "id": "C26494",
+              "name": "Variable use before initialization",
+              "shortDescription": {
+                "text": "Variable is uninitialized. Always initialize an object (type.5)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26494"
+            },
+            {
+              "id": "C26496",
+              "name": "Use const for variable",
+              "shortDescription": {
+                "text": "The variable is assigned only once, mark it as const (con.4)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26496"
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.cpp"
+          },
+          "roles": [
+            "analysisTarget",
+            "resultFile"
+          ],
+          "hashes": {
+            "sha-256": "0021b8316108e6230f0a308fdb83bd89a8439ac825d5fa2d789a8c642e5090e5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.h"
+          },
+          "hashes": {
+            "sha-256": "80b7ca5b163122108c20fc6df7038132995907e63f2895634a9a57c636ddcf8a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.h"
+          },
+          "hashes": {
+            "sha-256": "b91889c1493d15b24776ba74cd9722c26d087db5c312d34eae8bde2bb80dc7a8"
+          }
+        }
+      ]
+    }
+  ]
+}

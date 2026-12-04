@@ -1,0 +1,303 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [
+        {
+          "ruleId": "C26440",
+          "message": {
+            "text": "Function 'InitTime' can be declared 'noexcept' (f.6)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/custom_time.cpp"
+                },
+                "region": {
+                  "startLine": 27,
+                  "startColumn": 6
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "InitTime",
+                  "decoratedName": "?InitTime@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26493",
+          "message": {
+            "text": "Don't use C-style casts (type.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/custom_time.cpp"
+                },
+                "region": {
+                  "startLine": 29,
+                  "startColumn": 18,
+                  "endLine": 29,
+                  "endColumn": 36
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "InitTime",
+                  "decoratedName": "?InitTime@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26440",
+          "message": {
+            "text": "Function 'MarkTimeThisTick' can be declared 'noexcept' (f.6)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/custom_time.cpp"
+                },
+                "region": {
+                  "startLine": 37,
+                  "startColumn": 6
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "MarkTimeThisTick",
+                  "decoratedName": "?MarkTimeThisTick@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26496",
+          "message": {
+            "text": "The variable 'newTime' does not change after construction, mark it as const (con.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/custom_time.cpp"
+                },
+                "region": {
+                  "startLine": 39,
+                  "startColumn": 9,
+                  "endLine": 39,
+                  "endColumn": 56
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "MarkTimeThisTick",
+                  "decoratedName": "?MarkTimeThisTick@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26493",
+          "message": {
+            "text": "Don't use C-style casts (type.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/custom_time.cpp"
+                },
+                "region": {
+                  "startLine": 39,
+                  "startColumn": 21,
+                  "endLine": 39,
+                  "endColumn": 39
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "MarkTimeThisTick",
+                  "decoratedName": "?MarkTimeThisTick@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26440",
+          "message": {
+            "text": "Function 'GetElapsedTime' can be declared 'noexcept' (f.6)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/custom_time.cpp"
+                },
+                "region": {
+                  "startLine": 58,
+                  "startColumn": 7
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetElapsedTime",
+                  "decoratedName": "?GetElapsedTime@@YAMXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26440",
+          "message": {
+            "text": "Function 'GetExactTime' can be declared 'noexcept' (f.6)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/custom_time.cpp"
+                },
+                "region": {
+                  "startLine": 60,
+                  "startColumn": 7
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetExactTime",
+                  "decoratedName": "?GetExactTime@@YAMXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26493",
+          "message": {
+            "text": "Don't use C-style casts (type.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/custom_time.cpp"
+                },
+                "region": {
+                  "startLine": 62,
+                  "startColumn": 12,
+                  "endLine": 62,
+                  "endColumn": 30
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetExactTime",
+                  "decoratedName": "?GetExactTime@@YAMXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.52.37029.0",
+          "informationUri": "https://aka.ms/cpp/ca",
+          "rules": [
+            {
+              "id": "C26440",
+              "name": "Declare noexcept",
+              "shortDescription": {
+                "text": "Function can be declared 'noexcept' (f.6)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26440"
+            },
+            {
+              "id": "C26493",
+              "name": "No C-style cast",
+              "shortDescription": {
+                "text": "Don't use C-style casts (type.4)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26493"
+            },
+            {
+              "id": "C26496",
+              "name": "Use const for variable",
+              "shortDescription": {
+                "text": "The variable is assigned only once, mark it as const (con.4)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26496"
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.cpp"
+          },
+          "roles": [
+            "analysisTarget",
+            "resultFile"
+          ],
+          "hashes": {
+            "sha-256": "b810651d8aa597d11e8e9e5bad90ad92a211c29bd4696797b1c2d738d5a90359"
+          }
+        }
+      ]
+    }
+  ]
+}

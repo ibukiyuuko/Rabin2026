@@ -1,0 +1,131 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [
+        {
+          "ruleId": "C26440",
+          "message": {
+            "text": "Function 'input' can be declared 'noexcept' (f.6)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/rabin2026.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/Rabin2026.cpp"
+                },
+                "region": {
+                  "startLine": 9,
+                  "startColumn": 6
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "input",
+                  "decoratedName": "?input@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26496",
+          "message": {
+            "text": "The variable 'exitGame' does not change after construction, mark it as const (con.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/rabin2026.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Program Files/Homework/c++/Rabin2026/Rabin2026.cpp"
+                },
+                "region": {
+                  "startLine": 17,
+                  "startColumn": 10,
+                  "endLine": 17,
+                  "endColumn": 21
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "main",
+                  "decoratedName": "main",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.52.37029.0",
+          "informationUri": "https://aka.ms/cpp/ca",
+          "rules": [
+            {
+              "id": "C26440",
+              "name": "Declare noexcept",
+              "shortDescription": {
+                "text": "Function can be declared 'noexcept' (f.6)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26440"
+            },
+            {
+              "id": "C26496",
+              "name": "Use const for variable",
+              "shortDescription": {
+                "text": "The variable is assigned only once, mark it as const (con.4)."
+              },
+              "helpUri": "https://aka.ms/cpp/warnings/C26496"
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/rabin2026.cpp"
+          },
+          "roles": [
+            "analysisTarget",
+            "resultFile"
+          ],
+          "hashes": {
+            "sha-256": "bf6f545afeb7d9ec1b672fd8203e959518245a146e0e6cf891e49665b704b1dc"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/custom_time.h"
+          },
+          "hashes": {
+            "sha-256": "b91889c1493d15b24776ba74cd9722c26d087db5c312d34eae8bde2bb80dc7a8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///d:/program files/homework/c++/rabin2026/profile.h"
+          },
+          "hashes": {
+            "sha-256": "80b7ca5b163122108c20fc6df7038132995907e63f2895634a9a57c636ddcf8a"
+          }
+        }
+      ]
+    }
+  ]
+}
