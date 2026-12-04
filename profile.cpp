@@ -8,10 +8,7 @@
 #include <ranges>
 #include <algorithm>
 #include <print>
-
 #include <cassert> 
-#include <cstdio> 
-#include <cstring> 
 
 struct ProfileSample { 
     unsigned int instances = 1; // # of times ProfileBegin called
@@ -73,7 +70,8 @@ void ProfileEnd(const std::string& name){
     auto parent = std::views::filter(samples, [](const ProfileSample& sample) {
         return sample.openCount > 0;
         });
-    result->parentsNum = std::ranges::distance(parent);
+#pragma warning(suppress : 26472) //change __int64 to unsigned int
+    result->parentsNum = static_cast<unsigned int>(std::ranges::distance(parent));
     auto maxParentTime = std::ranges::max_element(parent, [](const ProfileSample& a, const ProfileSample& b) {
         return a.startTime < b.startTime;
         });
@@ -92,8 +90,8 @@ void StoreInHistory(const std::string&  name, float percent){
     oldRatio = 1.0f - newRatio;
 
     //check if it's already exist
-    auto result = std::ranges::find_if(history, [&name] (const ProfileSampleHistory& history) { //TODO: make "find the same name in Profile" a function
-        return history.name == name;
+    auto result = std::ranges::find_if(history, [&name] (const ProfileSampleHistory& his) { //TODO: make "find the same name in Profile" a function
+        return his.name == name;
         });
     if (result != history.end()) {
         result->time.ave = (result->time.ave * oldRatio) + (percent * newRatio);
@@ -154,14 +152,14 @@ void DrawOutput(void) {
         else if (sample.openCount > 0) {
             assert(!"ProfileBegin() called without a ProfileEnd()");
         }
-        auto sampleTime = sample.accumulator - sample.childrenSampleTime;
-        auto percentTime = (sampleTime / (g_endProfile - g_startProfile)) * 100.0f;
+        const auto sampleTime = sample.accumulator - sample.childrenSampleTime;
+        const auto percentTime = (sampleTime / (g_endProfile - g_startProfile)) * 100.0f;
         TimePercent percent = { percentTime ,percentTime ,percentTime };
         StoreInHistory(sample.name, percentTime);
         GetFromHistory(sample.name, percent);
 
         auto indentedName = sample.name;
-        std::println("{:5.1f} : {:5.1f} : {:5.1f} : {:3} :   {}", percent.ave, percent.max, percent.min, sample.instances, indentedName);
+        std::println("{:5.1f} : {:5.1f} : {:5.1f} : {:3} :   {}", percent.ave, percent.min, percent.max, sample.instances, indentedName);
     }
     std::println("");
     { // Reset samples for next frame
