@@ -1,2 +1,0 @@
-D:\Program Files\Homework\c++\Rabin2026\x64\Debug\Rabin2026.exe.lastcodeanalysissucceeded
-D:\Program Files\Homework\c++\Rabin2026\Rabin2026\x64\Debug\NativeCodeAnalysis.read.1.tlog
