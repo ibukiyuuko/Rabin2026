@@ -1,5 +1,6 @@
 #include "profile.h"
 #include "custom_time.h"
+#include "sample.h"
 #include <iostream>
 #include <vector>
 #include <ranges>
@@ -7,58 +8,30 @@
 #include <print>
 #include <cassert> 
 
-struct ProfileSample { 
-    unsigned int instances = 1; // # of times ProfileBegin called
-    int openCount = 1;              // # of times ProfileBegin w/o ProfileEnd
-    std::string_view name;              // Name of sample
-    float startTime = 0.0f;               // The current open profile start time
-    float accumulator = 0.0f;             // All samples this frame added together
-    float childrenSampleTime = 0.0f;       // Time taken by all children
-    unsigned int parentsNum = 0;       // Number of profile parents
-};
-struct TimePercent {
-    float ave = 0.0;       // Average time per frame (percentage)
-    float min = 0.0;       // Minimum time per frame (percentage)
-    float max = 0.0;       // Maximum time per frame (percentage)
-};
-struct ProfileSampleHistory {
-    std::string_view name = ""; // Name of the sample
-    TimePercent time;
-};
-
 std::vector<ProfileSample> samples;
 std::vector<ProfileSampleHistory> history;
-static float g_startProfile = 0.0f; 
-static float g_endProfile = 0.0f;
+
+static float startProfile = 0.0f; 
+static float endProfile = 0.0f;
 
 void profile::Init() noexcept {
-    g_startProfile = GetExactTime();
+    startProfile = GetExactTime();
 }
 
 void profile::Begin(std::string_view name){
-    for (auto& sample : samples) {
-        if (sample.name == name) {
-            sample.openCount++;
-            sample.instances++;
-            sample.startTime = GetExactTime();
-            assert(sample.openCount == 1);
-            return;
-        }
+    auto result = sample::Find(samples, name);
+    if (result != samples.end()) {
+        result->openCount++;
+        result->instances++;
+        result->startTime = GetExactTime();
+        assert(result->openCount == 1);
+        return;
     }
-    samples.push_back(ProfileSample{ //TODO: constructor
-        .instances = 1,
-        .openCount = 1,
-        .name = name,
-        .startTime = GetExactTime(),
-        .accumulator = 0.0f,
-        .childrenSampleTime = 0.0f
-        });
+    samples.emplace_back(name);
 }
 
 void profile::End(std::string_view name){
-    auto result = std::ranges::find_if(samples, [&name](const ProfileSample& sample) {
-        return sample.name == name;
-        });
+    auto result = sample::Find(samples, name);
     if (result == samples.end()) return;
     result->openCount--;
     const float endTime = GetExactTime();
@@ -86,10 +59,7 @@ void StoreInHistory(std::string_view  name, float percent){
     }
     oldRatio = 1.0f - newRatio;
 
-    //check if it's already exist
-    auto result = std::ranges::find_if(history, [&name] (const ProfileSampleHistory& his) { //TODO: make "find the same name in Profile" a function
-        return his.name == name;
-        });
+    auto result = sample::Find(history, name);
     if (result != history.end()) {
         result->time.ave = (result->time.ave * oldRatio) + (percent * newRatio); 
         if (percent < result->time.min) {
@@ -112,23 +82,13 @@ void StoreInHistory(std::string_view  name, float percent){
         }
     }
     else {
-        history.push_back(ProfileSampleHistory{ //TODO: constructor
-        .name = name,
-        .time = {
-            .ave = percent,
-            .min = percent,
-            .max = percent
-            }
-            });
+        history.emplace_back(name, percent);
     }
 }
 
-TimePercent GetFromHistory(std::string_view name){  //TODO: use the return value
-    auto result = std::ranges::find_if(history, [&name](const ProfileSampleHistory& his) {
-        return his.name == name;
-        });
+TimePercent GetFromHistory(std::string_view name){ 
+    auto result = sample::Find(history, name);
     if (result != history.end()) {
-        //result->time = ;
         return result->time;
     }
     return {};
@@ -137,7 +97,7 @@ TimePercent GetFromHistory(std::string_view name){  //TODO: use the return value
 void profile::DrawOutput() {
     if (samples.empty()) return;
 
-    g_endProfile = GetExactTime();
+    endProfile = GetExactTime();
     std::println("  Ave :   Min :   Max :   # : Profile Name");
     std::println("--------------------------------------------");
 
@@ -149,8 +109,7 @@ void profile::DrawOutput() {
             assert(!"ProfileBegin() called without a ProfileEnd()");
         }
         const auto sampleTime = sample.accumulator - sample.childrenSampleTime;
-        const auto percentTime = (sampleTime / (g_endProfile - g_startProfile)) * 100.0f;
-        //TimePercent percent = { percentTime ,percentTime ,percentTime };
+        const auto percentTime = (sampleTime / (endProfile - startProfile)) * 100.0f;
         StoreInHistory(sample.name, percentTime);
         TimePercent percent = GetFromHistory(sample.name);
 
@@ -160,6 +119,6 @@ void profile::DrawOutput() {
     std::println("");
     { // Reset samples for next frame
         samples.clear();
-        g_startProfile = GetExactTime();
+        startProfile = GetExactTime();
     }
 }
