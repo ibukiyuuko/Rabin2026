@@ -1,4 +1,3 @@
-#define _CRT_SECURE_NO_WARNINGS
 #pragma comment(lib, "winmm")
 #include "custom_time.h"
 #include "profile.h"
@@ -6,7 +5,6 @@
 #include <thread>
 using namespace std::literals;
 
-void input(){}
 void update(){ std::this_thread::sleep_for(200ms); }
 void render(){
     std::this_thread::sleep_for(400ms);
@@ -14,19 +12,17 @@ void render(){
 } //TODO: new file
 
 int main(){
-    bool exitGame = false;
     InitTime();
-    Init();
-    while(!exitGame){
-        ProfileBegin("Main Game Loop");
-        input();
+    profile::Init();
+    while(true){
+        profile::Begin("Main Game Loop");
         update();
-        ProfileBegin("Graphics");
+        profile::Begin("Graphics");
         render();
-        ProfileEnd("Graphics");
-        ProfileEnd("Main Game Loop");
+        profile::End("Graphics");
+        profile::End("Main Game Loop");
 
-        DrawOutput(); // stop the clock and calculate all timings
+        profile::DrawOutput(); // stop the clock and calculate all timings
     }
     return 0;
 }

@@ -9,6 +9,6 @@
  */
 #pragma once
 
-void InitTime();
-float GetElapsedTime();
-float GetExactTime();
+void InitTime() noexcept;
+float GetElapsedTime() noexcept;
+float GetExactTime() noexcept;

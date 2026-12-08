@@ -7,6 +7,7 @@
  * below is included in the resulting source code, for example:
  * "Portions Copyright (C) Steve Rabin, 2000"
  */
+#include "custom_time.h"
 #include<chrono>
 
 auto globalStartTime = std::chrono::steady_clock::now();
@@ -15,8 +16,8 @@ float timeLastTick = -1.0f;
 
 void InitTime() noexcept {
     globalStartTime = std::chrono::steady_clock::now();
-    currentTime = -1.0f;
-    timeLastTick = -1.0f;
+    currentTime = 0.0f;
+    timeLastTick = 0.001f;
 }
 
 float GetElapsedTime() noexcept { return (timeLastTick); }

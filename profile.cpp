@@ -1,7 +1,6 @@
 #include "profile.h"
 #include "custom_time.h"
 #include <iostream>
-#include <string>
 #include <vector>
 #include <ranges>
 #include <algorithm>
@@ -11,7 +10,7 @@
 struct ProfileSample { 
     unsigned int instances = 1; // # of times ProfileBegin called
     int openCount = 1;              // # of times ProfileBegin w/o ProfileEnd
-    std::string name;              // Name of sample
+    std::string_view name;              // Name of sample
     float startTime = 0.0f;               // The current open profile start time
     float accumulator = 0.0f;             // All samples this frame added together
     float childrenSampleTime = 0.0f;       // Time taken by all children
@@ -23,7 +22,7 @@ struct TimePercent {
     float max = 0.0;       // Maximum time per frame (percentage)
 };
 struct ProfileSampleHistory {
-    std::string name = ""; // Name of the sample
+    std::string_view name = ""; // Name of the sample
     TimePercent time;
 };
 
@@ -32,11 +31,11 @@ std::vector<ProfileSampleHistory> history;
 static float g_startProfile = 0.0f; 
 static float g_endProfile = 0.0f;
 
-void Init(){
+void profile::Init() noexcept {
     g_startProfile = GetExactTime();
 }
 
-void ProfileBegin(const std::string& name){
+void profile::Begin(std::string_view name){
     for (auto& sample : samples) {
         if (sample.name == name) {
             sample.openCount++;
@@ -56,7 +55,7 @@ void ProfileBegin(const std::string& name){
         });
 }
 
-void ProfileEnd(const std::string& name){
+void profile::End(std::string_view name){
     auto result = std::ranges::find_if(samples, [&name](const ProfileSample& sample) {
         return sample.name == name;
         });
@@ -79,7 +78,7 @@ void ProfileEnd(const std::string& name){
     result->accumulator += dif;
 }
 
-void StoreInHistory(const std::string&  name, float percent){
+void StoreInHistory(std::string_view  name, float percent){
     float oldRatio;
     float newRatio = 0.8f * GetElapsedTime();
     if(newRatio > 1.0f){
@@ -92,7 +91,7 @@ void StoreInHistory(const std::string&  name, float percent){
         return his.name == name;
         });
     if (result != history.end()) {
-        result->time.ave = (result->time.ave * oldRatio) + (percent * newRatio); //TODO: check if there's anything that can be improved
+        result->time.ave = (result->time.ave * oldRatio) + (percent * newRatio); 
         if (percent < result->time.min) {
             result->time.min = percent;
         }
@@ -124,19 +123,18 @@ void StoreInHistory(const std::string&  name, float percent){
     }
 }
 
-void GetFromHistory(const std::string& name, TimePercent& time){ 
-    if (history.empty()) return;
+TimePercent GetFromHistory(std::string_view name){  //TODO: use the return value
     auto result = std::ranges::find_if(history, [&name](const ProfileSampleHistory& his) {
         return his.name == name;
         });
     if (result != history.end()) {
-        result->time = time;
-        return;
+        //result->time = ;
+        return result->time;
     }
-    time = { 0.0f, 0.0f, 0.0f };
+    return {};
 }
 
-void DrawOutput() {
+void profile::DrawOutput() {
     if (samples.empty()) return;
 
     g_endProfile = GetExactTime();
@@ -152,12 +150,12 @@ void DrawOutput() {
         }
         const auto sampleTime = sample.accumulator - sample.childrenSampleTime;
         const auto percentTime = (sampleTime / (g_endProfile - g_startProfile)) * 100.0f;
-        TimePercent percent = { percentTime ,percentTime ,percentTime };
+        //TimePercent percent = { percentTime ,percentTime ,percentTime };
         StoreInHistory(sample.name, percentTime);
-        GetFromHistory(sample.name, percent);
+        TimePercent percent = GetFromHistory(sample.name);
 
-        auto indentedName = sample.name;
-        std::println("{:5.1f} : {:5.1f} : {:5.1f} : {:3} :   {}", percent.ave, percent.min, percent.max, sample.instances, indentedName);
+        //auto indentedName = sample.name; //TODO: fix indentation. The original output put child-samples "inside" the parent sample
+        std::println("{:5.1f} : {:5.1f} : {:5.1f} : {:3} :   {}", percent.ave, percent.min, percent.max, sample.instances, sample.name);
     }
     std::println("");
     { // Reset samples for next frame

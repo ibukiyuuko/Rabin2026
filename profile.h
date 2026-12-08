@@ -9,9 +9,13 @@
  */
 
 #pragma once
-#include <string>
+#include<string_view>
 
-void Init();
-void ProfileBegin(const std::string& name);
-void ProfileEnd(const std::string& name);
-void DrawOutput();
+//:TODOconsider namespace
+namespace profile
+{
+	void Init() noexcept;
+	void Begin(std::string_view name);
+	void End(std::string_view name);
+	void DrawOutput();
+}
