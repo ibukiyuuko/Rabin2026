@@ -1,7 +1,6 @@
 #include "profile.h"
 #include "custom_time.h"
 #include "sample.h"
-#include <iostream>
 #include <vector>
 #include <ranges>
 #include <algorithm>
@@ -10,7 +9,6 @@
 
 std::vector<ProfileSample> samples;
 std::vector<ProfileSampleHistory> history;
-
 static float startProfile = 0.0f; 
 static float endProfile = 0.0f;
 
@@ -61,25 +59,7 @@ void StoreInHistory(std::string_view  name, float percent){
 
     auto result = sample::Find(history, name);
     if (result != history.end()) {
-        result->time.ave = (result->time.ave * oldRatio) + (percent * newRatio); 
-        if (percent < result->time.min) {
-            result->time.min = percent;
-        }
-        else {
-            result->time.min = (result->time.min * oldRatio) + (percent * newRatio);
-        }
-
-        if (result->time.min < 0.0f) {
-            result->time.min = 0.0f;
-        }
-
-        if (percent > result->time.max) {
-            result->time.max = percent;
-        }
-        else {
-            result->time.max =
-                (result->time.max * oldRatio) + (percent * newRatio);
-        }
+        result->time.Update(percent, oldRatio, newRatio);
     }
     else {
         history.emplace_back(name, percent);
@@ -98,6 +78,7 @@ void profile::DrawOutput() {
     if (samples.empty()) return;
 
     endProfile = GetExactTime();
+    //std::println("  Ave :   Min :   Max :   # : {:^15}", "Profile Name");
     std::println("  Ave :   Min :   Max :   # : Profile Name");
     std::println("--------------------------------------------");
 
@@ -113,8 +94,8 @@ void profile::DrawOutput() {
         StoreInHistory(sample.name, percentTime);
         TimePercent percent = GetFromHistory(sample.name);
 
-        //auto indentedName = sample.name; //TODO: fix indentation. The original output put child-samples "inside" the parent sample
-        std::println("{:5.1f} : {:5.1f} : {:5.1f} : {:3} :   {}", percent.ave, percent.min, percent.max, sample.instances, sample.name);
+        //TODO: fix indentation. The original output put child-samples "inside" the parent sample
+        std::println("{:5.1f} : {:5.1f} : {:5.1f} : {:3} : {:^15}", percent.ave, percent.min, percent.max, sample.instances, sample.name);
     }
     std::println("");
     { // Reset samples for next frame

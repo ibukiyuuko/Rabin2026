@@ -20,6 +20,27 @@ struct TimePercent {
     float ave = 0.0f;       // Average time per frame (percentage)
     float min = 0.0f;       // Minimum time per frame (percentage)
     float max = 0.0f;       // Maximum time per frame (percentage)
+
+    void Update(float percent, float oldRatio, float newRatio) noexcept {
+        ave = (ave * oldRatio) + (percent * newRatio);
+        if (percent < min) {
+            min = percent;
+        }
+        else {
+            min = (min * oldRatio) + (percent * newRatio);
+        }
+
+        if (min < 0.0f) {
+            min = 0.0f;
+        }
+        if (percent > max) {
+            max = percent;
+        }
+        else {
+            max =
+                (max * oldRatio) + (percent * newRatio);
+        }
+    }
 };
 struct ProfileSampleHistory {
     std::string_view name; // Name of the sample
