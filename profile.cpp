@@ -7,8 +7,8 @@
 #include <print>
 #include <cassert> 
 
-std::vector<ProfileSample> samples;
-std::vector<ProfileSampleHistory> history;
+std::vector<Sample> samples;
+std::vector<History> history;
 static float startProfile = 0.0f; 
 static float endProfile = 0.0f;
 
@@ -35,12 +35,11 @@ void profile::End(std::string_view name){
     const float endTime = GetExactTime();
     const float dif = endTime - result->startTime;
 
-    auto parent = std::views::filter(samples, [](const ProfileSample& sample) {
+    auto parent = std::views::filter(samples, [](const Sample& sample) {
         return sample.openCount > 0;
         });
-#pragma warning(suppress : 26472) //change __int64 to unsigned int
-    result->parentsNum = static_cast<unsigned int>(std::ranges::distance(parent));
-    auto maxParentTime = std::ranges::max_element(parent, [](const ProfileSample& a, const ProfileSample& b) {
+    result->parentsNum = std::distance(parent.begin(), parent.end());
+    auto maxParentTime = std::ranges::max_element(parent, [](const Sample& a, const Sample& b) {
         return a.startTime < b.startTime;
         });
     if (maxParentTime != parent.end()) {
@@ -50,15 +49,10 @@ void profile::End(std::string_view name){
 }
 
 void StoreInHistory(std::string_view  name, float percent){
-    float oldRatio;
-    float newRatio = 0.8f * GetElapsedTime();
-    if(newRatio > 1.0f){
-        newRatio = 1.0f;
-    }
-    oldRatio = 1.0f - newRatio;
-
     auto result = sample::Find(history, name);
     if (result != history.end()) {
+        const float newRatio = std::min(0.8f * GetElapsedTime(), 0.0f);
+        const float oldRatio = 1.0f - newRatio;
         result->time.Update(percent, oldRatio, newRatio);
     }
     else {
@@ -78,7 +72,6 @@ void profile::DrawOutput() {
     if (samples.empty()) return;
 
     endProfile = GetExactTime();
-    //std::println("  Ave :   Min :   Max :   # : {:^15}", "Profile Name");
     std::println("  Ave :   Min :   Max :   # : Profile Name");
     std::println("--------------------------------------------");
 
@@ -94,7 +87,6 @@ void profile::DrawOutput() {
         StoreInHistory(sample.name, percentTime);
         TimePercent percent = GetFromHistory(sample.name);
 
-        //TODO: fix indentation. The original output put child-samples "inside" the parent sample
         std::println("{:5.1f} : {:5.1f} : {:5.1f} : {:3} : {:^15}", percent.ave, percent.min, percent.max, sample.instances, sample.name);
     }
     std::println("");
